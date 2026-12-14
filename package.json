@@ -1,0 +1,12 @@
+{
+  "name": "secret-santa",
+  "version": "1.0.0",
+  "description": "No-login Secret Santa draw with family and adult/kid rules. One HTML file.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "npx --yes serve ."
+  },
+  "engines": { "node": ">=18" }
+}
